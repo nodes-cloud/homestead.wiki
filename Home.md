@@ -1,21 +1,31 @@
 # Install
 
+First clone our fork of homestead
+
 ```bash
 git clone git@github.com:nodes-cloud/homestead.git ~/nhomestead
 ```
+
+After this install the script
 
 ```bash
 cd ~/nhomestead
 bash init.sh
 ```
 
+Start the vagrant machine, if you don't have homestead, it will be downloaded
+
 ```bash
 vagrant up
 ```
 
+Then login to your machine
+
 ```bash
 vagrant ssh
 ```
+
+Because homestead is setup in a way thats a lot different from our setup, we have a small script to switch our nginx for apache, and a lot of other stuff
 
 ```bash
 wget http://nodesmanager.io/bin/nodes-homestead
@@ -23,10 +33,21 @@ chmod +x nodes-homestead
 ./nodes-homestead
 ```
 
+Then run the nodes command as usual
+
 ```bash
 nodes
 ```
-(In the nodes command run Github Token and Console init)
+
+(In the nodes command run Github Token and Console init) (Tip: You can find your current github token in ~/.ndev-php7/config.yaml)
+
+Then do
+
+```bash
+ssh git@github.com
+ssh git@git.ournodes.com
+```
+And say yes to both
 
 Logout of the Virtualmachine again (CTRL+D)
 
@@ -34,9 +55,9 @@ Change ~/.homestead/Homestead.yaml
 
 From
 ```
-folders:
-    - map: ~/Code
-      to: /home/vagrant/Code
+#folders:
+#    - map: ~/nodes-projects
+#      to: /var/www
 ```
 to
 ```
