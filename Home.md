@@ -71,3 +71,15 @@ After this:
 vagrant reload
 vagrant ssh
 ```
+
+When you have setup a project, you need to add it to your hosts file, edit it in your favorite editor e.g.:
+```bash
+sudo vim /etc/hosts
+```
+
+Set it up like
+
+```bash
+192.168.10.15 riide.local-like.st
+192.168.10.15 baas.local-like.st
+```
