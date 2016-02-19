@@ -78,6 +78,7 @@ sudo vim /etc/hosts
 Set it up like
 
 ```bash
+192.168.10.15 local-like.st
 192.168.10.15 riide.local-like.st
 192.168.10.15 baas.local-like.st
 ```
