@@ -44,3 +44,9 @@ folders:
     - map: ~/nodes-projects
       to: /var/www
 ```
+
+After this:
+```
+vagrant reload
+vagrant ssh
+```
