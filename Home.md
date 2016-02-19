@@ -76,6 +76,8 @@ vagrant reload
 vagrant ssh
 ```
 
+# Setup projects
+
 When you have setup a project, you need to add it to your hosts file, edit it in your favorite editor e.g.:
 ```bash
 sudo vim /etc/hosts
