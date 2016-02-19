@@ -45,14 +45,6 @@ nodes
 
 (In the nodes command run Github Token and Console init) (Tip: You can find your current github token in ~/.ndev-php7/config.yaml)
 
-Then do
-
-```bash
-ssh git@github.com
-ssh git@git.ournodes.com
-```
-And say yes to both
-
 Logout of the Virtualmachine again (CTRL+D)
 
 Change ~/.homestead/Homestead.yaml
