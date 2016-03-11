@@ -52,6 +52,12 @@ nodes
 
 Logout of the Virtualmachine again (CTRL+D)
 
+Create folder nodes-projects
+
+```
+mkdir ~/nodes-projects
+```
+
 Change ~/.nhomestead/Homestead.yaml
 
 From
