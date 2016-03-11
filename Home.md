@@ -52,7 +52,7 @@ nodes
 
 Logout of the Virtualmachine again (CTRL+D)
 
-Change ~/.homestead/Homestead.yaml
+Change ~/.nhomestead/Homestead.yaml
 
 From
 ```
