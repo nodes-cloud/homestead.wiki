@@ -5,7 +5,7 @@ To attach database and apache to your existing code base run "Fix project" from 
 
 #### First ensure that you have the following software installed
 
-Vagrant 1.8.x and Virtualbox 4.3+
+Vagrant 1.8.x+ and Virtualbox 4.3+
 
 # Install
 
