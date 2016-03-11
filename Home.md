@@ -3,9 +3,15 @@ The nhomestead is a fork of the laravel homestead, that is changed a bit to fit 
 If you already have the ndev-php7 machine, you will still have the same codebase, but all databases are gone, so remember to make a backup :-)
 To attach database and apache to your existing code base run "Fix project" from the nodes command
 
+# First ensure that you have the following software (and versions) installed.
+
+Vagrant 1.8.x
+
+Virtualbox
+
 # Install
 
-First clone our fork of homestead
+Clone our fork of homestead
 
 ```bash
 git clone git@github.com:nodes-cloud/homestead.git ~/nhomestead
