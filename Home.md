@@ -71,6 +71,7 @@ to
 folders:
     - map: ~/nodes-projects
       to: /var/www
+      type: nfs
 ```
 
 After this:
