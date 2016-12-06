@@ -16,7 +16,7 @@ Clone our fork of homestead
 ```bash
 git clone git@github.com:nodes-cloud/homestead.git ~/nhomestead-71
 
-cd ~/nhomestead
+cd ~/nhomestead-71
 
 git checkout php7.1
 ```
