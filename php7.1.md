@@ -49,6 +49,7 @@ Then run the nodes command as usual
 nodes
 ```
 
+Lastly you need to run "Fix project" for the projects you want to use, to setup apache conf file, and fetch db from like.st for each project
 ```bash
 nodes -> select "Fix project" -> Input project name for projects your want to use on nhomestead 7.1
 ```
