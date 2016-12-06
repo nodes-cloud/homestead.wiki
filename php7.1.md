@@ -1,3 +1,5 @@
+**IMPORTANT!! .. This guide only works if you already have homestead, if you don't contact the operations team**
+
 The nhomestead is a fork of the laravel homestead, that is changed a bit to fit our environment.
 
 If you already have the ndev-php7 machine, you will still have the same codebase, but all databases are gone, so remember to make a backup :-)
