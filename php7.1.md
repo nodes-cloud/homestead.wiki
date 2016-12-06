@@ -21,14 +21,6 @@ cd ~/nhomestead-71
 git checkout php7.1
 ```
 
-**If you already have installed nhomestead 7.0 ignore the next step**
-After this install the script
-
-```bash
-cd ~/nhomestead
-bash init.sh
-```
-
 Start the vagrant machine, if you don't have homestead, it will be downloaded
 
 ```bash
@@ -55,54 +47,6 @@ Then run the nodes command as usual
 nodes
 ```
 
-**if you already have nhomestead 7.0 run the following command, and ignore the rest of the guide**
 ```bash
 nodes -> select "Fix project" -> Input project name for projects your want to use on nhomestead 7.1
-```
-
-(In the nodes command run Github Token and Console init) (Tip: You can find your current github token in ~/.ndev-php7/config.yaml)
-
-Logout of the Virtualmachine again (CTRL+D)
-
-Create folder nodes-projects
-
-```
-mkdir ~/nodes-projects
-```
-
-Change ~/.nhomestead/Homestead.yaml
-
-From
-```
-#folders:
-#    - map: ~/nodes-projects
-#      to: /var/www
-```
-to
-```
-folders:
-    - map: ~/nodes-projects
-      to: /var/www
-      type: nfs
-```
-
-After this:
-```
-vagrant reload
-vagrant ssh
-```
-
-# Setup projects
-
-When you have setup a project, you need to add it to your hosts file, edit it in your favorite editor e.g.:
-```bash
-sudo vim /etc/hosts
-```
-
-Set it up like
-
-```bash
-192.168.10.15 local-like.st
-192.168.10.15 riide.local-like.st
-192.168.10.15 baas.local-like.st
 ```
