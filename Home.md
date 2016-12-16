@@ -7,9 +7,7 @@ To attach database and apache to your existing code base run "Fix project" from 
 
 #### First ensure that you have the following software installed
 
-Vagrant 1.8.x+ and Virtualbox 4.3+
-
-**NOTE: Don't use Vagrant 1.8.7, it is currently bugged with laravel homestead**
+Vagrant 1.9.1+ and Virtualbox 5.1.10+
 
 # Install
 
