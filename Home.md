@@ -82,6 +82,19 @@ vagrant reload
 vagrant ssh
 ```
 
+# Setup db
+```
+sudo su -
+debconf-set-selections <<< "mysql-server-5.7 mysql-server/root_password password nodes09"
+debconf-set-selections <<< "mysql-server-5.7 mysql-server/root_password_again password nodes09"
+apt-get remove mysql-server
+apt-get install mysql-server
+dpkg-reconfigure mysql-server-5.7
+CTRL+D
+
+mkdir -p /var/nodes/templates && git clone git@github.com:nodes-cloud/templates.git /var/nodes/templates/
+```
+
 # Setup projects
 
 When you have setup a project, you need to add it to your hosts file, edit it in your favorite editor e.g.:
