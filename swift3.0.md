@@ -1,6 +1,8 @@
 # [BETA] (optional) Installing Swift
 Consult Operations before running!
 
+**IMPORTANT!! .. This guide only works if you already have homestead, if you don't contact the operations team**
+
 ```bash
 vim install_swift.sh
 ```
