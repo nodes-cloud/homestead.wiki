@@ -111,6 +111,7 @@ Set it up like
 ```
 
 # [BETA] (optional) Installing Swift
+Consult Operations before running!
 
 ```bash
 vim install_swift.sh
