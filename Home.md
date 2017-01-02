@@ -160,5 +160,5 @@ PATH=/usr/bin:$PATH
 Run script:
 
 ```bash
-chmod u+x install_swift.sh && sudo ./install_swift.sh
+sudo chmod u+x install_swift.sh && sudo ./install_swift.sh
 ```
