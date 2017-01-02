@@ -9,7 +9,7 @@ vim install_swift.sh
 
 Add the following to the file:
 
-(Type "`<esc>` i" to insert)
+(Type `<esc> i` to insert)
 
 ```
 #!/bin/bash
@@ -45,7 +45,7 @@ SWIFT_ARCHIVE_NAME=$SWIFT_BRANCH2-$SWIFT_PLATFORM && \
 PATH=/usr/bin:$PATH
 ```
 
-(Type "`<esc>` :wq" to write and exit)
+(Type `<esc> :wq` to write and exit)
 
 Run script:
 
