@@ -110,7 +110,7 @@ Set it up like
 192.168.10.15 baas.local-like.st
 ```
 
-# (optional) Installing Swift
+# [BETA] (optional) Installing Swift
 
 ```bash
 vim install_swift.sh && chmod +x install_swift.sh
