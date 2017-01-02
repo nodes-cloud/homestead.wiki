@@ -40,6 +40,10 @@ SWIFT_ARCHIVE_NAME=$SWIFT_BRANCH2-$SWIFT_PLATFORM && \
 
 # Set Swift Path
 PATH=/usr/bin:$PATH
+
+# Install Vapor toolbox
+/usr/bin/curl -sL toolbox.vapor.sh | bash
+
 ```
 
 (Type `<esc> :wq` to write and exit)
