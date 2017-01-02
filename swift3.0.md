@@ -38,9 +38,6 @@ SWIFT_ARCHIVE_NAME=$SWIFT_BRANCH2-$SWIFT_PLATFORM && \
   tar -xvzf $SWIFT_ARCHIVE_NAME.tar.gz --directory / --strip-components=1 && \
   rm -r ./$SWIFT_ARCHIVE_NAME* 
 
-# Vapor Install
-#RUN /usr/bin/curl -sL toolbox.vapor.sh | bash
-
 # Set Swift Path
 PATH=/usr/bin:$PATH
 ```
