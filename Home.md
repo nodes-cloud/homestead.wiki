@@ -113,7 +113,7 @@ Set it up like
 # [BETA] (optional) Installing Swift
 
 ```bash
-vim install_swift.sh && chmod +x install_swift.sh
+vim install_swift.sh
 ```
 
 Add the following to the file:
@@ -156,6 +156,8 @@ PATH=/usr/bin:$PATH
 
 (Type "<esc> :wq" to write and exit)
 
+Run script:
+
 ```bash
-vim install_swift.sh && chmod +x install_swift.sh
+chmod +x install_swift.sh %% sudo ./install_swift.sh
 ```
