@@ -11,7 +11,8 @@ To attach database and apache to your existing code base run "Fix project" from 
 
 Vagrant 1.9.1+ and Virtualbox 5.1.10+
 
-You can find them here:
+#### You can find them here:
+
 https://releases.hashicorp.com/vagrant/
 https://www.virtualbox.org/wiki/Downloads
 
