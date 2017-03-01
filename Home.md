@@ -103,6 +103,11 @@ CTRL+D
 mkdir -p /var/nodes/templates && git clone git@github.com:nodes-cloud/templates.git /var/nodes/templates/
 ```
 
+# Install PHPMyAdmin
+```
+cd /var/www/ && sudo wget https://files.phpmyadmin.net/phpMyAdmin/4.6.6/phpMyAdmin-4.6.6-all-languages.zip -O pma.zip && sudo unzip pma.zip && sudo mkdir phpmyadmin && sudo mv ./phpMyAdmin-4.6.6-all-languages/* ./phpmyadmin/ && sudo rm -r pma.zip phpMyAdmin-4.6.6-all-languages && sudo chown www-data:www-data -R /var/www/phpmyadmin
+```
+
 # Setup projects
 
 When you have setup a project, you need to add it to your hosts file, edit it in your favorite editor e.g.:
