@@ -14,6 +14,7 @@ Vagrant 1.9.1+ and Virtualbox 5.1.10+
 #### You can find them here:
 
 https://releases.hashicorp.com/vagrant/
+
 https://www.virtualbox.org/wiki/Downloads
 
 # Install
