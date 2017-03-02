@@ -105,7 +105,7 @@ mkdir -p /var/nodes/templates && git clone git@github.com:nodes-cloud/templates.
 
 # Install PHPMyAdmin
 ```
-cd /var/www/ && sudo wget https://files.phpmyadmin.net/phpMyAdmin/4.6.6/phpMyAdmin-4.6.6-all-languages.zip -O pma.zip && sudo unzip pma.zip && sudo mkdir phpmyadmin && sudo mv ./phpMyAdmin-4.6.6-all-languages/* ./phpmyadmin/ && sudo rm -r pma.zip phpMyAdmin-4.6.6-all-languages && sudo chown www-data:www-data -R /var/www/phpmyadmin
+PMA_VERSION=4.6.6 && cd /var/www && wget https://files.phpmyadmin.net/phpMyAdmin/$PMA_VERSION/phpMyAdmin-$PMA_VERSION-all-languages.zip && unzip phpMyAdmin-*-all-languages.zip && mv phpMyAdmin-*-all-languages phpmyadmin && rm ./phpMyAdmin-*-all-languages.zip
 ```
 
 # Setup projects
