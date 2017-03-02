@@ -90,6 +90,11 @@ vagrant reload
 vagrant ssh
 ```
 
+Edit php.ini variables:
+```
+sudo find /etc/php* -type f -name "php.ini" 2>/dev/null | while read filename; do sudo sed -i 's/upload_max_filesize = [0-9]*[BMG]/upload_max_filesize = -1/' $filename; sudo sed -i 's/post_max_size = [0-9]*[BMG]/post_max_size = -1/' $filename;  sudo sed -i 's/memory_limit = [0-9]*[BMG]/memory_limit = -1/' $filename; grep -E '(upload_max_filesize|post_max_size|memory_limit)' $filename; done 
+```
+
 # Setup db
 ```
 sudo su -
@@ -103,7 +108,7 @@ CTRL+D
 mkdir -p /var/nodes/templates && git clone git@github.com:nodes-cloud/templates.git /var/nodes/templates/
 ```
 
-# Install PHPMyAdmin
+**Install PHPMyAdmin**
 ```
 PMA_VERSION=4.6.6 && cd /var/www && wget https://files.phpmyadmin.net/phpMyAdmin/$PMA_VERSION/phpMyAdmin-$PMA_VERSION-all-languages.zip && unzip phpMyAdmin-*-all-languages.zip && mv phpMyAdmin-*-all-languages phpmyadmin && rm ./phpMyAdmin-*-all-languages.zip
 ```
