@@ -84,6 +84,14 @@ folders:
       type: nfs
 ```
 
+Change ~/.nhomestead/Vagrantfile
+
+Uncomment the following line:
+```
+    #config.vm.provision :shell, :inline => "service apache2 start", run: "always"
+```
+
+
 After this:
 ```
 vagrant reload
